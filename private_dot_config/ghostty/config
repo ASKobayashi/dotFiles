@@ -1,0 +1,52 @@
+# Kitty's referenced theme is missing; this built-in matches its effective colors.
+theme = Kitty Default
+font-family = MesloLGS Nerd Font Mono
+font-size = 17
+
+cursor-style = block
+cursor-style-blink = false
+shell-integration = detect
+shell-integration-features = no-cursor
+scrollback-limit-lines = 4000
+scrollback-limit-bytes = unlimited
+
+# Match Kitty's effective window, clipboard, and Option-key defaults.
+window-padding-x = 0
+window-padding-y = 0
+background-opacity = 1
+background-blur = false
+macos-option-as-alt = false
+copy-on-select = false
+clipboard-trim-trailing-spaces = true
+macos-titlebar-style = tabs
+
+# Notify after a command runs for at least 10 seconds while unfocused.
+notify-on-command-finish = unfocused
+notify-on-command-finish-after = 10s
+notify-on-command-finish-action = no-bell,notify
+
+# Kitty's "window" is approximated by a Ghostty split.
+keybind = ctrl+shift+enter=new_split:auto
+keybind = super+enter=new_split:auto
+keybind = ctrl+shift+w=close_surface
+keybind = super+shift+d=close_surface
+keybind = ctrl+shift+bracket_left=goto_split:previous
+keybind = ctrl+shift+bracket_right=goto_split:next
+
+# Kitty OS-window and tab shortcuts.
+keybind = ctrl+shift+n=new_window
+keybind = super+n=new_window
+keybind = super+shift+w=close_window
+keybind = ctrl+shift+t=new_tab
+keybind = super+t=new_tab
+keybind = ctrl+shift+q=close_tab
+keybind = super+w=close_tab
+keybind = ctrl+shift+arrow_left=previous_tab
+keybind = ctrl+shift+arrow_right=next_tab
+keybind = super+shift+bracket_left=previous_tab
+keybind = super+shift+bracket_right=next_tab
+keybind = ctrl+tab=next_tab
+keybind = ctrl+shift+tab=previous_tab
+keybind = ctrl+shift+comma=move_tab:-1
+keybind = ctrl+shift+period=move_tab:1
+keybind = ctrl+super+comma=reload_config

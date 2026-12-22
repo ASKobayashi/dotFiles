@@ -11,6 +11,7 @@ cargo install lsd procs bottom bat
 {{ else if eq .chezmoi.os "darwin" -}}
 #!/bin/sh
 brew install bat fish fd fzf gh hexyl lsd nvim procs ripgrep tmux fisher font-meslo-lg-nerd-font bottom
+brew install --cask ghostty
 
 {{ end -}}
 {{- end }}
